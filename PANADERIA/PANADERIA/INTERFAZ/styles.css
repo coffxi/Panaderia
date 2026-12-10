@@ -1,0 +1,505 @@
+/* General */
+body {
+    font-family: 'Playfair Display', serif;
+    margin: 0;
+    padding: 0;
+    background-color: #2C1F1A; /* Marrón oscuro cálido */
+    color: #584646; /* Beige suave */
+  }
+  
+  /* Header */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-image: url('RECURSOS/FONDO_INI.jpg'); /* Imagen de fondo */
+    background-size: cover;
+    background-position: center;
+    color: #F5ECE3; /* Texto claro para contraste */
+    border-bottom: 2px solid #fcf9f8; /* Bordes */
+  }
+  
+  h1 {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #ffffff; /* Blanco cálido */
+      margin: 0;
+      margin-right: 5px;
+  }
+  
+  .logo-container {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo-container img {
+    filter: invert(1) brightness(2);
+    mix-blend-mode: screen;
+    height: 100px;
+    margin-right: 10px;
+  }
+  
+  .site-name {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ffffff; /* Blanco cálido */
+    margin: 0;
+  }
+  
+  
+  /* Main layout */
+  .main {
+    display: grid;
+    grid-template-columns: 200px 1fr 300px;
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  /* Sidebar */
+  .sidebar {
+    background-color: #3F2A24; /* Fondo oscuro */
+    padding: 20px;
+    height: 100vh;
+    width: 180px; /* Reduce el ancho de la sidebar */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; /* Espaciado entre los botones */
+    border-right: 2px solid #fcf9f846; /* Bordes */
+  }
+  
+  .sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+  }
+  
+  .sidebar li {
+    text-align: center;
+  }
+  
+  .sidebar ul li {
+    margin: 30px 0; /* Espacio entre los botones */
+  }
+  
+  /* Estilo de los botones */
+  .sidebar a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px; /* Menor espaciado entre icono y texto */
+    text-decoration: none;
+    background-color: #3F2A24; 
+    color: #FFF8F0; /* Blanco cálido */
+    padding: 10px 8px; /* Menor padding */
+    border-radius: 12px; /* Esquinas más suaves */
+    box-shadow: 0 3px 5px rgba(233, 231, 231, 0.2);
+    transition: all 0.3s ease;
+    width: 60%; /* Ajuste de tamaño */
+    max-width: 120px; /* Tamaño máximo de los botones */
+    margin: 0 auto; /* Centrado horizontal */
+  }
+  
+  .sidebar a:hover {
+    background-color: #4b7c80; /* Color más claro al pasar el cursor */
+    transform: translateY(-2px); /* Menos elevación */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.3); /* Más profundidad */
+  }
+  
+  .sidebar a i {
+    font-size: 1.9rem; /* Icono más pequeño */
+  }
+  
+  .sidebar a span {
+    font-size: 0.85rem; /* Texto más pequeño */
+    font-weight: normal; /* Menos peso en la fuente */
+    text-transform: capitalize; /* Texto con primera letra en mayúscula */
+  }
+  
+
+  .funciones-section {
+    margin: 0 auto; /* Centra horizontalmente */
+    padding: 10px 0; /* Ajusta el espacio superior e inferior */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: -100px; /* Sube la sección */
+  }
+  .agregar-section {
+    margin: 0 auto; /* Centra horizontalmente */
+    padding: 10px 0; /* Ajusta el espacio superior e inferior */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: -100px; /* Sube la sección */
+  }
+
+
+  
+  
+  
+  h2 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ffffff; /* Blanco cálido */
+    margin: 0;
+    margin-left:-130px;
+    margin-bottom: 1.9rem;
+  }
+
+
+  /* Botones de acción */
+  /* Estilo base para todos los botones */
+  .action-btn {
+    padding: 10px 15px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 8px; /* Botones redondeados */
+    cursor: pointer;
+    color: white;
+    font-size: 14px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  .details-btn {
+    background-color: #17a2b8; /* Azul para detalles */
+  }
+  .details-btn:hover {
+    background-color: #1396a2;
+    transform: scale(1.1);
+  }
+  
+ 
+  /* ESTILO DE CARDS */
+  /* TITULOS */
+  h4 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ffffff; /* Blanco cálido */
+    margin: 0;
+    margin-right: 5px;
+  }
+  h5 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-top: 5px;   /* Ajusta el espacio superior */
+    margin-bottom: -20px; /* Ajusta el espacio inferior */
+  }
+  /* CONTENEDOR DE LAS CARDS */
+  .card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+    gap: 30px; /* Espaciado entre las cards */
+    padding: 50px; /* Espacio alrededor */
+    max-width: 1400px;
+    margin: 0 auto; /* Centra el contenedor en la página */
+  }
+  /* Aseguramos que el texto y los iconos estén centrados en la card */
+  .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra todo el contenido de la card */
+    justify-content: center; /* Centra todo el contenido de la card */
+    text-align: center; /* Alinea el texto al centro */
+    padding: 60px 40px; /* Ajustes de padding */
+    border-radius: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(135deg, #e4c7a5, #9c724c);
+    color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+  /* Efecto hover para las cards */
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  /* ESTILO PARA LOS ICONOS DENTRO DE LAS CARDS */
+  .card-icon {
+    font-size: 3rem; /* Tamaño del icono */
+    margin-bottom: 15px; /* Espacio debajo del icono */
+    color: #fff; /* Color blanco */
+    display: block; /* Esto asegura que el icono se trate como un bloque */
+    margin-left: auto; /* Centra el icono horizontalmente */
+    margin-right: auto; /* Centra el icono horizontalmente */
+    transition: transform 0.2s ease; /* Efecto de transición */
+  }
+  /* Efecto hover para los iconos */
+  .card-icon:hover {
+    transform: scale(1.2); /* Efecto de aumento en tamaño */
+  }
+  /* TEXTO EN LAS CARDS */
+  .card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+  }
+  .card p {
+    font-size: 1rem;
+    color: #fceae0; /* Blanco más suave para contraste */
+    line-height: 1.5;
+    margin: 0;
+  }
+  * {
+    text-decoration: none !important;
+  }
+  
+  /*FORMULARIO PARA AGREGAR PAN*/
+  /* Contenedor del formulario */
+  .formulario-pan{
+    margin-top: 60px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    width: 100%;
+    margin: 20px auto;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(252, 252, 252, 0.959);
+  }
+  .formulario-pan-edit{
+    margin-top: 60px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    width: 100%;
+    margin: 20px auto;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(252, 252, 252, 0.959);
+  }
+  
+  /* Título */
+  h7 {
+    text-align: center;
+    font-size: 3rem;
+    color: #ffffff;
+  }
+  h8 {
+    text-align: center;
+    font-size: 1rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+  }
+ 
+  /* Fila de los campos */
+  .form-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+  }
+
+  /* Columnas para los campos */
+  .form-column {
+    flex: 1;
+    min-width: 200px;
+  }
+
+  /* Estilos de los labels */
+  label {
+    font-size: 1.2rem;
+    color: #0e0d0d;
+    margin-bottom: 8px;
+    display: block;
+  }
+  /* Estilos de los inputs */
+  input[type="text"],
+  input[type="number"],
+  input[type="file"],
+  select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1.2rem;
+    background-color: #f9f9f967;
+  }
+  
+  /* Estilo para el cuadro de imagen */
+  .image-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }  
+  .image-upload-box span {
+    font-size: 1rem;
+    color: #333;
+  }
+  
+  
+  .symbol-button {
+    background-color: #e4c7a5;
+    color: white;
+    border: none;
+    padding: 2px 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    margin: 0 10px;
+  }
+  .symbol-button:hover{
+    background-color: #805d3e;
+  }
+  
+  .number {
+    font-size: 2rem;
+    padding: 0 10px;
+  }
+  
+  /* Estilo del botón de enviar */
+  .submit-btn {
+    background-color: #9c724c;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1.3rem;
+    width: 62%;
+    margin: 0 auto; /* Esto centrará el botón horizontalmente */
+    display: block; 
+  }
+  .submit-btn-lim {
+    background-color: #4c939c;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1.3rem;
+    width: 62%;
+    margin: 0 auto; /* Esto centrará el botón horizontalmente */
+    display: block; 
+  }
+  .submit-btn-fin {
+    background-color: #849c4c;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1.3rem;
+    width: 62%;
+    margin: 0 auto; /* Esto centrará el botón horizontalmente */
+    display: block; 
+  }
+  .submit-btn-añadir {
+    background-color: #e4a34d;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1.3rem;
+    width: 62%;
+    margin: 0 auto; /* Esto centrará el botón horizontalmente */
+    display: block; 
+  }
+  .submit-btn:hover,
+  .submit-btn-fin:hover, 
+  .submit-btn-lim:hover,
+  .submit-btn-añadir:hover{
+    background-color: #e4c7a598;
+  }
+
+  /* Resaltar los campos requeridos */
+  input[required],
+  select[required] {
+    border: 2px solid #007bff;
+  }
+  input[required]:focus,
+  select[required]:focus  {
+    border-color: #0056b3;
+    outline: none;
+  }
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .formulario-pan {
+        width: 80%;
+        padding: 20px;
+    }
+  
+    /* Ajuste en la fila para pantallas pequeñas */
+    .form-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+  
+    /* Asegurando que las columnas se apilen correctamente */
+    .form-column,
+      .image-column {
+          width: 100%;
+      }
+      
+  }
+/* ESTILO DE LAS TABLAS */
+table {
+  width: 100%;
+  background-color: #805d3e;
+  color: #000000;
+  border-radius: 5px; /* Bordes redondeados */
+  overflow: hidden; /* Para que los bordes redondeados se mantengan intactos */
+  margin-bottom: 20px; /* Espacio debajo de la tabla */
+}
+
+th, td {
+  color: #000000;
+  padding: 15px;
+  text-align: left;
+  transition: all 0.3s ease; /* Transición suave para cambios */
+}
+
+th {
+  background-color: #ffffff; /* Azul para encabezado */
+  color: #805d3e;
+  font-weight: bold;
+  text-transform: uppercase; /* Mayúsculas para darle un toque más formal */
+  letter-spacing: 1px; /* Espaciado de letras */
+}
+
+th i {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+
+tr {
+  background-color: #f9f9f9;
+  transition: all 0.3s ease; /* Transición para el efecto hover */
+}
+#otrosBox {
+  display: none;
+  margin-top: 10px;
+}
+
+.message {
+  font-size: 1.5rem;
+  position: fixed;
+  bottom: -100px; /* Inicialmente fuera de la vista */
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #99fa7b; /* Fondo claro */
+  color: #168500; /* Texto oscuro */
+  border-left: 6px solid #55f724; 
+  padding: 20px;
+  border-radius: 10px;
+  opacity: 0; /* Empieza invisible */
+  pointer-events: none; /* Impide que se pueda hacer clic en ella */
+  transition: opacity 0.5s ease, bottom 0.5s ease; /* Transición suave */
+}
+
+.message.show {
+  opacity: 1; /* Hacerla visible */
+  pointer-events: auto; /* Permitir interacciones cuando esté visible */
+  bottom: 50px; /* Posición visible cuando la clase 'show' está activa */
+}
+
+
